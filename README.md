@@ -18,6 +18,7 @@ CoA Build Hub (coabuildhub.com) dejó de funcionar, y Project Ascension cerró s
 | `index.html`, `assets/` | Web estática (HTML, CSS y JS sin dependencias ni compilación) |
 | `assets/coa-builder-icon.webp`, `assets/coa-icons.css` | Sprite de iconos y su mapa de posiciones |
 | `assets/icons/` | Iconos que no estaban en el sprite, descargados de wow.zamimg.com |
+| `assets/classes/` | Iconos de 7 clases que no estaban en el sprite, obtenidos de ardenwow.com |
 | `data/index.json` | Clases y metadatos de todas las builds |
 | `data/builds/<id>.json` | Guía, talentos y comentarios de cada build |
 | `data/classes/<clase>.json` | Árboles de talentos y base de habilidades de cada clase |

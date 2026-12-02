@@ -21,9 +21,12 @@ const icon = (name, extra = "") => {
 };
 const classOf = (slug) => state.index.classes.find((c) => c.slug === slug);
 const CLASS_ICONS = new Set(["barbarian", "chronomancer", "cultist", "guardian", "necromancer", "pyromancer", "ranger", "reaper", "starcaller", "stormbringer", "suncleric", "tinker", "witchdoctor", "witchhunter"]);
+// Iconos de clase que no están en el sprite (obtenidos de ardenwow.com)
+const CLASS_PNG = new Set(["bloodmage", "felsworn", "knight-of-xoroth", "primalist", "runemaster", "templar", "venomancer"]);
 function classIcon(c, extra = "") {
   const k = c.slug.replace(/-/g, "");
   if (CLASS_ICONS.has(k)) return icon("class-" + k, extra);
+  if (CLASS_PNG.has(c.slug)) return `<span class="icon ${extra}"><img src="assets/classes/${c.slug}.png" alt="" loading="lazy"></span>`;
   return `<span class="icon ${extra}" style="display:grid;place-items:center;background:linear-gradient(135deg,${c.color}55,#0b0d12);color:${c.color};font:700 18px Cinzel,serif">${esc(c.name[0])}</span>`;
 }
 async function getJSON(url) {
