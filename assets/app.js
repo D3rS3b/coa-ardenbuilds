@@ -13,7 +13,12 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const fmt = (n) => (n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, "") + "k" : String(n));
 const date = (s) => new Date(s).toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" });
 const iconCls = (name) => "ci-" + String(name || "").toLowerCase().replace(/[^a-z0-9_-]/g, "_");
-const icon = (name, extra = "") => `<span class="icon ${extra}"><span class="coa-icon ${iconCls(name)}"></span></span>`;
+// Icono: "nombre" = sprite, "@archivo" = assets/icons/archivo.jpg, "" = genérico
+const icon = (name, extra = "") => {
+  if (!name) return `<span class="icon ${extra}"><img src="assets/icons/inv_misc_questionmark.jpg" alt="" loading="lazy"></span>`;
+  if (name[0] === "@") return `<span class="icon ${extra}"><img src="assets/icons/${esc(name.slice(1))}.jpg" alt="" loading="lazy"></span>`;
+  return `<span class="icon ${extra}"><span class="coa-icon ${iconCls(name)}"></span></span>`;
+};
 const classOf = (slug) => state.index.classes.find((c) => c.slug === slug);
 const CLASS_ICONS = new Set(["barbarian", "chronomancer", "cultist", "guardian", "necromancer", "pyromancer", "ranger", "reaper", "starcaller", "stormbringer", "suncleric", "tinker", "witchdoctor", "witchhunter"]);
 function classIcon(c, extra = "") {
