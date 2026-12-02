@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arden Builds — Archivo de builds de Conquest of Azeroth</title>
+  <meta name="description" content="Archivo navegable de las 128 builds de la comunidad de Conquest of Azeroth (Project Ascension), con árboles de talentos interactivos y guías completas.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2 29 9v14L16 30 3 23V9z' fill='%23d6a54a'/><path d='M16 8 23 12v8l-7 4-7-4v-8z' fill='%230d0f14'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/coa-icons.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 29 9v14L16 30 3 23V9z" fill="currentColor"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="#0d0f14"/></svg>
+      <span>Arden<b>Builds</b></span>
+    </a>
+    <nav>
+      <a href="#/" data-nav="home">Builds</a>
+      <a href="#/classes" data-nav="classes">Clases</a>
+      <a href="#/about" data-nav="about">Acerca de</a>
+    </nav>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.8 4.8-1.4 1.4-4.8-4.8A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z" fill="currentColor"/></svg>
+      <input id="q" type="search" placeholder="Buscar builds, autores, etiquetas…" autocomplete="off">
+    </label>
+  </header>
+  <div class="banner">Archivo histórico: Project Ascension cerró sus reinos de WoW el 4-5 de septiembre de 2026. Datos de coabuildhub.com capturados el 31-07-2026.</div>
+  <main id="app" aria-live="polite"><div class="loading">Cargando…</div></main>
+  <div id="tip" class="tip" hidden></div>
+  <footer class="foot">
+    Proyecto de archivo sin ánimo de lucro, no afiliado a Project Ascension ni a Blizzard. Builds y guías © sus autores en CoA Build Hub.
+    Datos: <a href="https://github.com/f3rr311/CoA-Databank" target="_blank" rel="noopener">CoA-Databank</a>.
+  </footer>
+  <script src="assets/app.js" type="module"></script>
+</body>
+</html>
